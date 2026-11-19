@@ -90,6 +90,7 @@ firefox在url那栏最左边有一个图标可以点击清空当前网站的缓�
 chrome://apps
 chrome://flags
 chrome://settings/payments
+chrome://settings/autofill # 自动填充设置关闭，讨厌每次都提示要输入PIN密码
 chrome://password-manager/settings
 chrome://version # 可以查看启动时的命令与带参
 

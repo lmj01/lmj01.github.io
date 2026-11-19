@@ -118,6 +118,11 @@ Local AWS cloud emulator for integration tests. Run your app with normal AWS cli
 - [git](http://git.matchyun.com/)
 - [gitee](https://gitee.com/)
 
+</details>
+
+<details>
+<summary>工具</summary>
+
 ## 文档工具
 - [apiPost lmjie_good@163.com](https://workspace.apipost.net/guest/apis)
 - [飞书](https://www.feishu.cn/?from_site=lark)
@@ -151,6 +156,18 @@ Local AWS cloud emulator for integration tests. Run your app with normal AWS cli
 
 [emacs ftp download](https://mirror.twds.com.tw/gnu/emacs/windows/)
 
+## tmux
+```shell 
+sudo apt install tmux 
+winget install psmux 
+tmux ls # 列举当前的
+tmux new -s sessionName # 新建
+tmux attach -t 0
+tmux attach -t sessionName
+tmux rename-session -t 0 newSessionName
+tmux detach # ctrl + b d 分离会话和窗口，会话会在后台运行，可以退出窗口，下次可以加载会话
+tmux kill-session sessionName # 杀死会话
+```
 
 </details>
 
@@ -159,24 +176,9 @@ Local AWS cloud emulator for integration tests. Run your app with normal AWS cli
 <summary>开发网址</summary>
 
 - [本地文档](http://localhost:9000/)
-- [星链-dev-ip](http://192.168.0.162:28081/login)
-- [星链-dev-asia](http://192.168.0.166:38081/home)
-- [星链-亚太-测试](https://dentlink-test.sprintray.asia/login)
-- [星链-国内-测试](https://dentlink-test.sprintray.com.cn)
-- [admin](https://opt.sprintray.com.cn/#/login)
-- [admin-test](https://opt-test.sprintray.com.cn/#/case/all)
-- [admin-test-asia](https://opt-test.sprintray.asia/#/login)
-- [admin-dev-ip](http://192.168.0.162:21082/#/case/all)
-- [admin-dev-ip-asia](http://192.168.0.166:31082/#/login)
-- [算法对比-ip](http://192.168.0.162:7710/#/login)
-- [医生-us-dev](https://dev.account.sprintray.com/?redirectApp=designService)
-- [医生-cn-test](https://designservice-test.sprintray.com.cn/)
-- [医生-cn-dev](http://designservice-dev.sprintray.com.cn/)
-- [医生-cn](http://designservice.sprintray.com.cn/)
-- [医生-cn-ip-dev](http://192.168.0.162:21081/studio)
-- [医生-asia-ip-dev](http://192.168.0.166:31081/)
 - [wasm+webgl2](https://localhost:9930/)
 </details>
+
 
 <details>
 <summary>系统</summary>
@@ -194,4 +196,20 @@ Local AWS cloud emulator for integration tests. Run your app with normal AWS cli
 # CTRL + up 切换前一个
 # CTRL + left 切换下一个
 ```
+</details>
+
+<details>
+<summary>网络</summary>
+
+```shell
+curl ifconfig.me # 查询当前对外的公网ip地址 ifconfig.me是一个网址服务，通过连接它来获取信息
+curl ifconfig.me/all 
+curl ipinfo.io # 
+```
+
+## DNS 
+
+- [Global DNS propagation checker TUI](https://github.com/514-labs/dnsglobe)
+
+
 </details>

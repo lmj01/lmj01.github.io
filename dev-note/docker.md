@@ -20,8 +20,6 @@ docker run -v /home/user/config:/app/config containerIdOrName # 挂载目录，�
 docker run -i -t containerIdOrName /bin/bash # 进入终端
 docker run -d -p 80:80 --name mj-ngix nginx 
 docker cp containerIdOrName:/path/to/dir /local/path # 从容器中复制文件到本地
-docker logs containerIdOrName # 查看日志
-docker logs -f containerIdOrName # 滚动查看日志
 # 
 sudo docker image ls 
 sudo docker ps 
@@ -237,6 +235,19 @@ ps -e --no-headers | wc -l
 </details>
 
 <details>
+<summary>日志</summary>
+
+```shell 
+docker logs containerIdOrName # 查看日志
+docker logs -f containerIdOrName # 滚动查看日志
+docker logs containerID > container.log 2>&1 # 查看内容 
+docker logs --tail 500 containerID > container.log 2>&1 # 查看部分内容
+docker inspect --format='{{.LogPath}}' containerID # 找到对应的日志文件
+```
+
+</details>
+
+<details>
 <summary>部署环境</summary>
 
 ## 部署
@@ -263,6 +274,12 @@ ECS（弹性容器服务Elastic Container Service），是一个管理工具，A
 
 ### 阿里云FC
 云函数计算（Function compute，FC），一个端口一个服务，端口管理是通过与平台约定，有平台调度，
+
+```shell
+# 打包时需要按照acr-namespace/repo:version后就可以直接推送
+docker login --username=xxx registry.cn-beijing.aliyuncs.com # 先登录
+docker push registry.cn-beijing.aliyuncs.com/acr-namespace/repo:version # 按acr/repo:version推送上去
+```
 
 #### 自定义运行时Custom Runtime
 

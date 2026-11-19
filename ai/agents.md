@@ -120,9 +120,10 @@ git push origin master # 推送到自己的仓库
 # 先删除 repo/node_modules 和 .dsh/profiles/* # 备份修改的数据，如web/下的配置文件
 pnpm install # 更新依赖
 pnpm run clean # 执行删除
-pnpm run build # 在scripts/build.ts中 去掉if (import.meta.main) 让main直接运行起来， 是因为import.meta.main是在nodejs@24.2.0加入的特性
+pnpm run build # 编译代码生成执行
 pnpm dsh --profile web --dump-config > a.txt # 查看配置的插件
 pnpm dsh web --no-open # 不默认打开浏览器
+pnpm dsh web --patch ./meijie-plugin/cordis.yml --no-open
 # 模型问题
 # 每次更新后，默认的官方仓库的模型会很少，会删除旧的模型，如果账号不是官方的，就容易出现问题
 # 问题就是模型的名称不一致，官方的模型与提供的模型不一致的情况，所以要从第三方中转网关那里获取到对应模型名称。需要在模型广场中去查找对应的模型

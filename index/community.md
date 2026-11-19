@@ -7,10 +7,17 @@
 [Archive归档记录](https://archive.org/)
 
 
-## UX(User Experience用户体验)
+<details>
+<summary> UX(User Experience用户体验) </summary>
 
 - [Laws of UX is a collection of best practices that designers can consider when building user interfaces](https://lawsofux.com/)
 
+## [D2](https://declarative-dragging.github.io/D2.pdf)
+
+Declarative Dragging 
+
+
+</details>
 
 <details>
 <summary> Architecture</summary>
@@ -145,6 +152,17 @@ languages including common scripting languages such as Javascript, Perl, PHP, Py
 - 基本的抽象概念是否正确，是否误用
 
 [cordis内核](https://github.com/cordiverse/cordis)是一个很优秀的内核空间，看其论文是与[Koishi 是一个跨平台、可扩展、高性能的聊天机器人框架Cross-platform chatbot framework made with love](https://github.com/koishijs/koishi)也是有相同的思想在里面，插件化的思维。
+
+
+## 环境影响软件
+
+在我读书时代那时候硬件是稀缺且昂贵的，那时候的人开始榨干硬件性能，就像俄罗斯软件那样。在后来的变化中，我没有理解到软件会因为性价比的改变产生开发模式的改变。在云平台越普遍的使用情况下，工程师一层层的叠加框架还能活下去，那是时代的人快速的适应。几个G的内存根本不影响，是因为的大部分人使用的硬件资源优于软件资源，硬件是一次性的可以投资，但是软件大家的习惯就是不习惯付费购买。
+
+这个让我曾经感叹的就是公司的架构觉得了公司的软件项目的架构，人力资源匹配的就是当前公司的软件架构基础。这就是环境影响软件的开发。
+
+当网络环境不稳定，就必然在人机交互和代码效率上走到物理极限地步去，美国和中国的云很丰富，就是这样的。而且阅读很多美国的软件架构时，都会发现很多这样的概念太多了，大家都被卷得太快地抢占式得发展，以致软件得开发模式在改变。
+
+硅谷用架构得复杂去掩盖硬件的消耗，俄罗斯软件用代码的密度去逼退物理极限，
 
 </details>
 
