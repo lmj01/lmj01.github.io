@@ -255,6 +255,13 @@ sudo systemctl enable systemd-resolved
 sudo mv /etc/resolv.conf /etc/resolv.conf.bak
 sudo ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf
 ```
+
+## 磁盘
+
+```shell
+sudo fstrim / # 用于在已挂载的文件系统上丢弃的未使用的块，主要服务于SSD或精简置备存储
+```
+
 </details>
 
 

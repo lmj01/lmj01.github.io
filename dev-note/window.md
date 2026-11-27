@@ -179,8 +179,11 @@ WSL 2 是通过一个虚拟硬盘文件（ext4.vhdx）来存储所有 Linux 文�
 ```shell
 # 先关闭
 wsl.exe --shutdown
+wsl -l # 查看对应的distribution-name 
 # 扩容
 wsl --manage <distribution-name> --resize <new-size>
+wsl --manage <distribution-name> --move d:\xx\xxName
+wsl --manage --set-sparse, -s <true|false> # 将发行版的 vhdx 设置为稀疏，从而允许自动回收磁盘空间, 可能会损坏数据
 # 压缩文件
 # 以管理员身份打开 PowerShell，依次输入以下命令
 diskpart

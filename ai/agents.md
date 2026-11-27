@@ -149,6 +149,15 @@ gateway:
 ```
 配置生效后，在局域网内的其他设备浏览器中，访问 https://<DSH主机的局域网IP>:3443（默认端口 3443）。首次访问会提示自签名证书不受信任，确认继续后，输入你设置的账号密码即可登录使用。
 
+### mj-figma
+
+get figmaToken
+1. [login](https://www.figma.com)
+2. [open setting](https://www.figma.com/settings)
+3. enter security tag 
+4. find Personal access tokens 
+5. Generate new token 
+
 </details>
 
 <details>

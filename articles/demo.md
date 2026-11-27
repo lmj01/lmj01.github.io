@@ -3,7 +3,7 @@
 - [日刊-AI抓取新闻摘要](https://thysrael.github.io/Horizon/)
 - [日刊-zeli App用中文读科技新闻](https://zeli.app/zh)
 - [抓取AI论文并用视频解读](https://huggingface.co/spaces/brianxiadong0627/paper-digest)
-- [周刊-阮一峰日志](https://www.ruanyifeng.com/blog/)
+- [周刊-阮一峰日志](https://www.ruanyifeng.com/blog/) [历史内容导航](https://ruanyf.cjai.site/#browse)
 - [周刊-图形渲染-443](https://www.jendrikillner.com/tags/weekly/) [它的文章数据库的分类](https://www.jendrikillner.com/article_database/)
 - [周刊-This week in Rust](https://this-week-in-rust.org/)
 - [月刊-HelloGithub](https://hellogithub.com/periodical)

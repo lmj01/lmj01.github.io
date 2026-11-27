@@ -45,6 +45,12 @@ data is upstream in process of developing good models
 
 AI that lives on your computer. Open-source, private & always local.
 
+### [llm.asm Three complete LLM projects written in 100% pure x86-64 NASM assembly](https://github.com/alesha-pro/llm.asm)
+
+Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
+
+这是小模型的使用
+
 ### [Gemma 4 E2B inference in pure C](https://github.com/ryanssenn/gemma4.c)
 
 An educational project made to understand how LLM inference works. 教学的工程用以立即LLM的内部工作原理。
@@ -93,6 +99,9 @@ B是Billion的缩写，即十亿。
 | **上下文理解** | 容易“忘记”长对话或长文档前面的信息。 | 能更好地处理长文本，抓住前后关联。 |
 | **任务泛化** | 能执行基础的指令，但面对全新或复杂任务时灵活性较差。 | 能更好地理解抽象指令，并泛化到未见过的新任务上。 |
 | **幻觉程度** | 相对更容易“编造”知识。 | 在同等训练质量下，幻觉率更低，回答更可靠。 |
+
+Qwen3-0.6B 原生支持的上下文长度是 32,768 个 token（即 32K）, 中文场景下 1 个 token 有时能对应约 1.5 个汉字。 对于 Qwen3-0.6B，在手机或嵌入式设备上跑出 10 token/s 左右是正常的，而在优化过的平台上达到 100 token/s 以上也有可能
+
 
 ### 推理
 

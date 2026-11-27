@@ -1,6 +1,7 @@
 # articles
 
 - [行业](/articles/notes/trade.md)
+- [一句话](/articles/notes/oneSentence.md)
 - [3D引擎](/cg/engines.md)
 - [cordis](/cs/cordis.md)
 
