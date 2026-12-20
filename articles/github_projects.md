@@ -137,6 +137,10 @@ services:
       - /mnt/f/OldPhotos:/usr/src/app/external_old_photos:ro
 ```
 
+### [open board](https://github.com/openboard-chat/openboard)
+自托管即时通信 · Self-hosted IM running on Cloudflare's free tier. Native clients for Android, HarmonyOS, Windows, Linux & Web. Two interchangeable backends (Workers or FastAPI), MIT.
+
+
 ### [A command-line tool for Z-Library. Search, download, send to Kindle, and integrate with AI agents.](https://github.com/heartleo/zlib)
 命令行下载，这样就不需要客户端了，也不需要浏览器了，当然看不了广告了
 

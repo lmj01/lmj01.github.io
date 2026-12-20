@@ -165,6 +165,7 @@ Blender、Unreal 引擎采用 #include 语法，灵活性更高，需要在编�
 - [LYGIA Shader Library 有很多shader的代码，非常丰富的独立模块，可参考代码逻辑 ](https://github.com/patriciogonzalezvivo/lygia)
 - [2004 Simulating Ocean Water Jerry Tessendorf 波纹效果参考最多的文章](https://people.computing.clemson.edu/~jtessen/reports/papers_files/coursenotes2004.pdf)
 - [A series of tricks and techniques I learned doing tiny GLSL demos](https://blog.pkh.me/p/48-a-series-of-tricks-and-techniques-i-learned-doing-tiny-glsl-demos.html)
+- [The 10 Levels of Shader Math, An introduction to math for every level of programmer](https://fragcoord.xyz/t/tf1bv2g5)
 
 ### [Programming tricks in Shadertoy / GLSL一下glsl的代码片段](https://shadertoyunofficial.wordpress.com/2019/01/02/programming-tricks-in-shadertoy-glsl/)
 

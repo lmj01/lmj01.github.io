@@ -68,9 +68,17 @@ document.yourFormName.reset();
 
 </details>
 
+
+<details>
+<summary>ladybird</summary>
+
+[Ladybird](https://ladybird.org/) 是一个全新的浏览器
+
+</details>
+
+
 <details>
 <summary>firefox</summary>
-
 ## [firefox](https://www.firefox.com/en-US/)
 
 - [firefox nightly](https://ftp.mozilla.org/pub/firefox/nightly/)
@@ -86,6 +94,8 @@ firefox在url那栏最左边有一个图标可以点击清空当前网站的缓�
 
 <details>
 <summary> Chrome</summary>
+
+[chrome](https://www.google.com/chrome/) [chrome cn]()
 
 chrome://apps
 chrome://flags

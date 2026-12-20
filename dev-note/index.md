@@ -156,7 +156,9 @@ Local AWS cloud emulator for integration tests. Run your app with normal AWS cli
 
 [emacs ftp download](https://mirror.twds.com.tw/gnu/emacs/windows/)
 
-## tmux
+## 终端
+
+### tmux
 ```shell 
 sudo apt install tmux 
 winget install psmux 
@@ -168,6 +170,10 @@ tmux rename-session -t 0 newSessionName
 tmux detach # ctrl + b d 分离会话和窗口，会话会在后台运行，可以退出窗口，下次可以加载会话
 tmux kill-session sessionName # 杀死会话
 ```
+
+### [Zellij](https://zellij.dev/)
+
+[github](https://github.com/zellij-org/zellij) A terminal workspace with batteries included
 
 </details>
 

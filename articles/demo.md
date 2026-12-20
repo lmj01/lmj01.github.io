@@ -187,6 +187,7 @@
 - [youtube](https://www.youtube.com/)
 - [福布斯新闻](https://www.forbes.com)
 - [中国日报网](https://cn.chinadaily.com.cn/)
+- [公益影像档案馆-自1986年](https://psa-archive.pages.dev/)
 
 </div>
 </div>

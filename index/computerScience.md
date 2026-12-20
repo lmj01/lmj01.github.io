@@ -126,6 +126,11 @@ ffmpeg.setLogger(console.log);
 - [Building a collaborative text editor in Go协同开发文本编辑器的go实现思考](https://www.aadhav.me/posts/collaborative-editor)
 - [CRDT相关的资料集A Conflict-free Replicated Data Type (CRDT) is a data structure that simplifies distributed data storage systems and multi-user applications.](https://crdt.tech/)
 
+## 工具
+
+- [Network diagnostics in your terminal](https://github.com/matthart1983/netwatch)
+Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.
+
 </details>
 
 <details>
